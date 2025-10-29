@@ -1,0 +1,60 @@
+[
+  {
+    "facility_id": "F-001",
+    "account_id": "A-011977763",
+    "facility_name": "Acme Headquarters",
+    "address": "123 Industrial Way",
+    "city": "Chicago",
+    "state": "IL",
+    "zip_code": "60601",
+    "country": "USA",
+    "facility_type": "Office",
+    "size_sqft": 50000,
+    "status": "Operational",
+    "contact_person": "Jane Doe"
+  },
+  {
+    "facility_id": "F-002",
+    "account_id": "A-011977763",
+    "facility_name": "Acme Manufacturing Plant",
+    "address": "456 Factory Blvd",
+    "city": "Detroit",
+    "state": "MI",
+    "zip_code": "48201",
+    "country": "USA",
+    "facility_type": "Manufacturing",
+    "size_sqft": 150000,
+    "status": "Operational",
+    "contact_person": "Robert Williams"
+  },
+  {
+    "facility_id": "F-003",
+    "account_id": "A-022045891",
+    "facility_name": "TechStart Main Office",
+    "address": "789 Innovation Drive",
+    "city": "San Francisco",
+    "state": "CA",
+    "zip_code": "94102",
+    "country": "USA",
+    "facility_type": "Office",
+    "size_sqft": 25000,
+    "status": "Operational",
+    "contact_person": "Emily Davis"
+  },
+  {
+    "facility_id": "F-004",
+    "account_id": "A-033012345",
+    "facility_name": "Global Solutions HQ",
+    "address": "321 Corporate Plaza",
+    "city": "New York",
+    "state": "NY",
+    "zip_code": "10001",
+    "country": "USA",
+    "facility_type": "Office",
+    "size_sqft": 40000,
+    "status": "Operational",
+    "contact_person": "David Lee"
+  }
+]
+
+

@@ -1,0 +1,40 @@
+[
+  {
+    "account_id": "A-011977763",
+    "account_name": "Acme Corporation",
+    "account_type": "Enterprise",
+    "industry": "Manufacturing",
+    "status": "Active",
+    "created_date": "2020-01-15",
+    "total_employees": 5000,
+    "annual_revenue": 500000000,
+    "contact_email": "contact@acme-corp.com",
+    "primary_contact": "John Smith"
+  },
+  {
+    "account_id": "A-022045891",
+    "account_name": "TechStart Inc.",
+    "account_type": "SMB",
+    "industry": "Technology",
+    "status": "Active",
+    "created_date": "2021-03-20",
+    "total_employees": 150,
+    "annual_revenue": 15000000,
+    "contact_email": "info@techstart.com",
+    "primary_contact": "Sarah Johnson"
+  },
+  {
+    "account_id": "A-033012345",
+    "account_name": "Global Solutions Ltd.",
+    "account_type": "Enterprise",
+    "industry": "Consulting",
+    "status": "Active",
+    "created_date": "2019-06-10",
+    "total_employees": 2500,
+    "annual_revenue": 250000000,
+    "contact_email": "contact@globalsolutions.com",
+    "primary_contact": "Michael Chen"
+  }
+]
+
+
